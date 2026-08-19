@@ -37,7 +37,7 @@ develocity-maven-extension = "2.4.0"
 gradle-jrebel-plugin = "1.1.10"
 gradle-shadow-plugin = "9.4.1"
 jib-gradle-plugin = "3.5.3"
-jobrunr = "8.5.2"
+jobrunr = "8.8.1"
 jruby = "9.4.14.0"
 json-bind = "2.0.0"
 json-path = "2.9.0"
@@ -122,6 +122,7 @@ gradle-jrebel-plugin = { module = "gradle.plugin.org.zeroturnaround:gradle-jrebe
 gradle-shadow-plugin = { module = "com.gradleup.shadow:com.gradleup.shadow.gradle.plugin", version.ref = "gradle-shadow-plugin" }
 jib-gradle-plugin = { module = "gradle.plugin.com.google.cloud.tools:jib-gradle-plugin", version.ref = "jib-gradle-plugin" }
 jobrunr-micronaut = { module = "org.jobrunr:jobrunr-micronaut-feature", version.ref = "jobrunr" }
+jobrunr-micronaut-annotations = { module = "org.jobrunr:jobrunr-micronaut-annotations", version.ref = "jobrunr" }
 jruby = { module = "org.jruby:jruby", version.ref = "jruby" }
 json-bind = { module = "jakarta.json.bind:jakarta.json.bind-api", version.ref = "json-bind" }
 json-path = { module = "com.jayway.jsonpath:json-path", version.ref = "json-path" }

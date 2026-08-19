@@ -1,0 +1,20 @@
+package example.micronaut;
+
+import jakarta.inject.Singleton;
+import org.jobrunr.jobs.annotations.Job;
+import org.jobrunr.jobs.annotations.Recurring;
+
+@@Singleton
+public class EmailService {
+
+    @@Recurring(id = "weekly-digest", cron = "0 0 * * MON")
+    @@Job(name = "Weekly Digest")
+    public void sendWeeklyDigest() {
+        System.out.println("Weekly digest sent to all subscribers");
+    }
+
+    @@Job(name = "Confirmation email")
+    public void sendConfirmation(String emailAddress) {
+        System.out.println("Confirmation email sent to " + emailAddress);
+    }
+}
